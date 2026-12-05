@@ -41,4 +41,38 @@
   } else {
     revealItems.forEach(item => item.classList.add('visible'));
   }
+
+  // Copy a contact detail after an explicit user click.
+  document.addEventListener('click', async event => {
+    const button = event.target.closest('[data-copy]');
+    if (!button) return;
+    const value = button.getAttribute('data-copy');
+    const status = button.parentElement.querySelector('[data-copy-status]') ||
+      button.closest('.contact-method')?.querySelector('[data-copy-status]');
+    let copied = false;
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(value);
+        copied = true;
+      }
+    } catch (_) { /* use the fallback below */ }
+    if (!copied) {
+      const field = document.createElement('textarea');
+      field.value = value;
+      field.setAttribute('readonly', '');
+      field.style.position = 'fixed';
+      field.style.opacity = '0';
+      document.body.appendChild(field);
+      field.select();
+      try { copied = document.execCommand('copy'); } catch (_) { copied = false; }
+      field.remove();
+    }
+    if (status) status.textContent = copied ? 'Copied!' : 'Copy unavailable';
+    if (copied) {
+      const original = button.textContent;
+      button.textContent = 'Copied';
+      window.setTimeout(() => { button.textContent = original; }, 1800);
+    }
+  });
+
 })();

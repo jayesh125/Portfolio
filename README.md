@@ -1,51 +1,48 @@
-# Jayesh — Digital Marketing Portfolio
+# Jayesh Shinde — Digital Marketing Portfolio
 
-A responsive, multi-page portfolio built with plain HTML, CSS and JavaScript. It is designed for GitHub Pages and does not require a framework, build step, paid hosting or backend.
+A responsive, multi-page portfolio built with plain HTML, CSS and JavaScript for GitHub Pages. No framework, build step, paid hosting or backend is required.
 
-## Pages included
+## Pages
 
-- `index.html` — homepage and featured project highlights
-- `about.html` — introduction and approach
-- `projects.html` — featured Netzwerk Academy case studies and other projects
+- `index.html` — homepage and featured Netzwerk Academy work
+- `about.html` — introduction and working approach
+- `projects.html` — case studies and other practical projects
 - `case-study-tracking.html` — conversion tracking and analytics case study
 - `case-study-campaign.html` — two-month campaign case study
 - `skills.html` — skills and tools
-- `contact.html` — contact information
+- `contact.html` — actionable contact options, profile photo and resume download
 - `404.html` — not-found page
 
-## Before publishing — personal details to update
+## Contact details already configured
 
-1. **Name:** Search for `Jayesh` in the HTML files and replace it with the name you want displayed.
-2. **Email:** In `contact.html`, replace `YOUR_EMAIL@example.com` with your real email address in both the visible link and the `mailto:` links.
-3. **LinkedIn:** In `contact.html`, replace `YOUR-LINKEDIN` with your LinkedIn profile slug and URL.
-4. **Profile photo:** The homepage currently uses a typographic avatar (`J`) so it looks finished even without a photo. If you want a photo, add it under `assets/img/` and replace the `.avatar` block in `index.html` with an `<img>` element; keep descriptive alt text.
-5. **Evidence and results:** Add approved screenshots, exact campaign dates, budget, lead counts, cost figures and verified outcomes only when you have source evidence and permission to share it.
-6. **Case-study status:** The two Netzwerk Academy pages are written as practical case studies/frameworks. Before claiming that changes were deployed on a live client account, confirm the work was actually implemented and add supporting evidence. Do not present hypothetical or practice results as real campaign results.
+- Email: `jayesh.v.shinde1251@gmail.com` — opens a Gmail compose window
+- Phone: `+91 77679 37749` — direct call link plus a click-to-copy button
+- LinkedIn: `https://www.linkedin.com/in/jayesh-shinde-5a3089192/`
+- WhatsApp: `https://walink.me/gh76n7` — contact page CTA and floating button on every page
+- Resume: `assets/docs/Jayesh_Shinde_Resume.pdf` — download link in the navigation, homepage and contact page
 
-## Publish on GitHub Pages
+## Publish or update on GitHub Pages
 
-1. Create a new public repository on GitHub, for example `jayesh-portfolio`.
-2. Upload **the contents of this folder** (the HTML files and the `assets` folder) to the repository root. Do not upload the parent folder as an extra nested directory.
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Wait for GitHub Pages to publish the site and open the URL displayed in Settings → Pages.
+1. Open your `jayesh125.github.io/Portfolio` repository.
+2. Upload the **contents** of the `jayesh-portfolio` folder to the repository's `Portfolio` folder (or to the repository root if you want the site at the root URL). Do not add an extra nested `jayesh-portfolio` folder.
+3. Allow GitHub Pages to publish the changes. The existing site should update at `https://jayesh125.github.io/Portfolio/` if that is the folder configured for Pages.
+4. Test each contact action on the published HTTPS website. Gmail requires a signed-in Google account; phone calls require a device with a calling app; WhatsApp opens the supplied waLink destination.
 
-## Test locally
+## Local preview
 
-For a local preview, open a terminal in this folder and run:
+Run a static server from this folder:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000` in your browser. You can also open the HTML files directly, but using a local server is a better preview of a hosted static site.
+Then open `http://localhost:8000`.
 
-## Design and technical notes
+## Notes
 
-- Soft sage, muted teal, mist blue and warm-neutral palette; no light/dark mode toggle.
-- Responsive navigation and layouts for mobile, tablet and desktop.
-- No external JavaScript libraries or build tools.
-- Includes keyboard skip link, labelled mobile menu, reduced-motion support and basic page descriptions.
-- The contact links are placeholders until you add your real contact details.
-- GitHub Pages is static hosting: the site does not send contact-form data or store visitor submissions.
+- The soft sage, muted teal, mist-blue and warm-neutral visual theme is retained.
+- All internal links are relative, so the site can run from a GitHub Pages project folder such as `/Portfolio/`.
+- The floating WhatsApp shortcut appears on all pages.
+- The phone number can be copied with the Copy button or called with the Call link.
+- Gmail compose links open Gmail in a new tab. A browser may ask the visitor to sign in.
+- Case-study evidence should remain accurate. Add approved screenshots and verified campaign metrics only; do not invent or imply results that have not been confirmed.
